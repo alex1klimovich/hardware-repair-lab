@@ -1,26 +1,12 @@
-# Hardware Repair Lab
+# Why is the Apollo Twin X reading 0.9 Ω?
 
-These are my board-level electronics diagnostic notes. Each case records the symptom, measurements, current hypotheses, and the next test. Some investigations are unfinished; their status stays unfinished here too.
+That’s what I measured between the 3.3 V rail and ground on my audio interface. I used a thermal camera to see where the board was heating up.
 
-## Case studies
+[<img src="case-studies/apollo-twin-x/images/thermal-hotspot.png" width="330" alt="Thermal view of the Apollo board">](case-studies/apollo-twin-x/)
 
-| Device | Focus | Status |
-|---|---|---|
-| [Universal Audio Apollo Twin X](case-studies/apollo-twin-x/) | Power-rail isolation and thermal inspection | Fault area narrowed; repair unresolved |
+The hot spot gave me a place to start. I still need to work out which branch is pulling the resistance down and whether that reading is actually abnormal for this board.
 
-## Diagnostic method
-
-```mermaid
-flowchart LR
-    S["Document symptom"] --> V["Visual + safety inspection"]
-    V --> R["Resistance and rail checks"]
-    R --> T["Controlled power + thermal observation"]
-    T --> H["Rank hypotheses"]
-    H --> N["Choose the next discriminating test"]
-    N --> R
-```
-
-I keep observations separate from guesses, preserve the photos and measurements, and stop short of naming a failed component when the evidence does not support it.
+[See the board photos, measurements and what I’m checking next](case-studies/apollo-twin-x/)
 
 ## Safety and scope
 
